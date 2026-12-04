@@ -1,0 +1,8 @@
+{
+  "name": "Remix CreditVision AI — Credit Risk Analytics \u0026 Portfolio Monitoring System",
+  "description": "Institutional credit risk analytics, delinquency monitoring, customer segmentation, dual rule-based and logistic ML risk scoring, and evidence-linked AI business intelligence.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
